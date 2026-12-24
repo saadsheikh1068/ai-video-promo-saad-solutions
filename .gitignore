@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.wav
+*.tmp
+.DS_Store
+
+# Internal Guru upload copy (not part of the public repo)
+guru-portfolio.md
